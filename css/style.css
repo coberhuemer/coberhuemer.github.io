@@ -1,8 +1,9 @@
 :root {
   --text: #595959;
   --heading: #222;
-  --link: #267cb9;
+  --link: #3d6489;
   --rule: #e5e5e5;
+  --accent: #7d2f2f;
   --font: "Noto Sans", "Helvetica Neue", Arial, sans-serif;
   --bar: 64px;
 }
@@ -81,7 +82,7 @@ a:hover { text-decoration: underline; }
 
 .sidebar h1 {
   margin: 0 0 20px;
-  color: var(--heading);
+  color: var(--accent);
   font-size: 36px;
   font-weight: 700;
   line-height: 1.2;
@@ -125,7 +126,7 @@ a:hover { text-decoration: underline; }
 
 .content h2 {
   margin: 0 0 20px;
-  color: var(--heading);
+  color: var(--accent);
   font-size: 26px;
   font-weight: 700;
   line-height: 1.3;
