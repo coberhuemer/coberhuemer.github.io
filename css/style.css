@@ -1,7 +1,7 @@
 :root {
   --text: #595959;
   --heading: #222;
-  --link: #3d6489;
+  --link: #2f69a6;
   --rule: #e5e5e5;
   --accent: #7d2f2f;
   --font: "Noto Sans", "Helvetica Neue", Arial, sans-serif;
@@ -27,6 +27,7 @@ body {
 
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
+a.underline { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Top bar with menu on the right */
 .topbar {
