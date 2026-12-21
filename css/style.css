@@ -149,6 +149,9 @@ a:hover { text-decoration: underline; }
   line-height: 1.45;
 }
 
+.paper .presented { font-size: 15px; }
+.presented strong { color: var(--heading); }
+
 .toggles { display: flex; flex-wrap: wrap; gap: 0 14px; }
 
 .toggle {
