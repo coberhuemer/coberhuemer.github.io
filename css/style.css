@@ -21,8 +21,8 @@ body {
   background: #fff;
   color: var(--text);
   font-family: var(--font);
-  font-size: 18px;
-  line-height: 1.75;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 a { color: var(--link); text-decoration: none; }
@@ -45,12 +45,12 @@ a:hover { text-decoration: underline; }
   max-width: 1280px;
   height: var(--bar);
   margin: 0 auto;
-  padding: 0 48px;
+  padding: 0 40px;
 }
 
 .topbar-inner a {
   color: var(--heading);
-  font-size: 17px;
+  font-size: 16px;
 }
 .topbar-inner a:hover { color: var(--link); text-decoration: none; }
 
@@ -66,24 +66,24 @@ a:hover { text-decoration: underline; }
 /* Two columns */
 .wrapper {
   display: grid;
-  grid-template-columns: 400px minmax(0, 1fr);
-  gap: 100px;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 64px;
   max-width: 1280px;
   margin: 0 auto;
-  padding: 44px 48px 80px;
+  padding: 40px 40px 80px;
 }
 
 /* Left column */
 .sidebar {
   position: sticky;
-  top: calc(var(--bar) + 44px);
+  top: calc(var(--bar) + 40px);
   align-self: start;
 }
 
 .sidebar h1 {
   margin: 0 0 20px;
   color: var(--accent);
-  font-size: 36px;
+  font-size: 30px;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -127,7 +127,7 @@ a:hover { text-decoration: underline; }
 .content h2 {
   margin: 0 0 20px;
   color: var(--accent);
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -135,7 +135,7 @@ a:hover { text-decoration: underline; }
 .content .subhead {
   margin: 0 0 16px;
   color: #8c8279;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 400;
 }
 
@@ -167,7 +167,7 @@ a:hover { text-decoration: underline; }
   margin: 6px 0 4px;
   padding-left: 14px;
   border-left: 2px solid var(--rule);
-  font-size: 17px;
+  font-size: 15px;
   text-align: justify;
   hyphens: auto;
 }
@@ -175,8 +175,8 @@ a:hover { text-decoration: underline; }
 /* Teaching */
 .teach {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
-  gap: 6px 20px;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 4px 20px;
   margin: 0 0 28px;
 }
 .teach .year { color: var(--heading); }
@@ -184,7 +184,7 @@ a:hover { text-decoration: underline; }
 
 /* Phones and small screens */
 @media (max-width: 900px) {
-  body { font-size: 17px; }
+  body { font-size: 15px; }
   :root { --bar: 56px; }
   .topbar-inner { gap: 22px; padding: 0 20px; }
   .wrapper {
@@ -193,7 +193,7 @@ a:hover { text-decoration: underline; }
     padding: 28px 20px 60px;
   }
   .sidebar { position: static; }
-  .sidebar h1 { font-size: 32px; }
+  .sidebar h1 { font-size: 28px; }
   .photo { max-width: 200px; }
   .bio p, .paper .panel { text-align: left; }
   .teach { grid-template-columns: 96px minmax(0, 1fr); gap: 6px 14px; }
