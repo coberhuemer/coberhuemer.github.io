@@ -144,7 +144,7 @@ a:hover { text-decoration: underline; }
 .paper p { margin: 0; }
 
 .paper-title {
-  color: var(--heading);
+  color: var(--accent);
   font-weight: 700;
   line-height: 1.45;
 }
