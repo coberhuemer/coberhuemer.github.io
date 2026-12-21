@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clemens Oberhuemer</title>
+  <meta name="description" content="Clemens Oberhuemer, PhD candidate in Economics at Universitat Pompeu Fabra. Environmental, urban, and labor economics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="topbar-inner" aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a class="cv-button" href="files/CV_Oberhuemer.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
+
+  <div class="wrapper">
+
+    <aside class="sidebar">
+      <h1>Clemens Oberhuemer</h1>
+      <img class="photo" src="images/photo.jpg" alt="Clemens Oberhuemer" width="900" height="900">
+      <p class="position">
+        PhD Candidate in Economics<br>
+        <a href="https://www.upf.edu">Universitat Pompeu Fabra</a><br>
+        Barcelona, Spain
+      </p>
+      <p class="links">
+        <a href="files/CV_Oberhuemer.pdf" target="_blank" rel="noopener">CV</a><span class="sep">|</span><a href="mailto:clemens.oberhuemer@upf.edu">Email</a>
+      </p>
+    </aside>
+
+    <main class="content">
+      <section class="bio">
+        <p>I am a PhD candidate in Economics at <strong>Universitat Pompeu Fabra</strong>, under the supervision of <a href="https://albrecht-glitz.com/">Albrecht Glitz</a> and <a href="https://sites.google.com/view/davidknagy">David Nagy</a>. My research interests lie in Environmental, Urban, and Labor Economics.</p>
+        <p>In Spring 2027, I will visit <strong>UC Berkeley</strong>.</p>
+      </section>
+
+      <hr>
+
+      <section id="research">
+        <h2>Research</h2>
+        <h3 class="subhead">Work in Progress</h3>
+
+        <div class="paper">
+          <p class="paper-title">Untapped Roofs: Productivity, Financial Barriers, and Welfare in Clean Technologies</p>
+        </div>
+
+        <div class="paper">
+          <p class="paper-title">School Segregation, Educational Achievement and Sorting: Evidence from Barcelona's Shock Plan</p>
+          <p>with <a href="https://juanpascualt.github.io/">Juan Pascual</a> and <a href="https://sergiquintana.github.io/">Sergi Quintana</a></p>
+          <div class="toggles">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="school-abs">Abstract</button>
+          </div>
+          <p class="panel" id="school-abs" hidden>Barcelona's Shock Plan Against School Segregation reserves seats for socioeconomically vulnerable students in each public and charter school. We estimate impacts on school segregation, parental applications, and achievement using difference-in-differences. Preliminary results show sizable reductions in segregation as schools converge to quota targets. However, higher vulnerable-student shares lead to fewer applications from non-vulnerable families. We build a structural model of school and neighborhood choice to study how the policy affects residential sorting and house prices.</p>
+        </div>
+
+        <div class="paper">
+          <p class="paper-title">Scope of Work: How Firms and Careers Combine Occupations</p>
+          <p>with <a href="https://peterjohnlambert.com/">Peter John Lambert</a> and <a href="https://www.linkedin.com/in/tongmeng-xie/">Tongmeng Xie</a></p>
+          <div class="toggles">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="scope-abs">Abstract</button>
+          </div>
+          <p class="panel" id="scope-abs" hidden>Most people work alongside other occupations and change occupations over their careers, yet little is known about which occupations belong together and why this matters for workers. Using LinkedIn data on 1.8 million firms and the careers of 133 million workers, we build two maps of occupations, one from the occupations firms staff together and one from the occupations workers combine over their careers. We show that firms hire most from outside at an intermediate scope of work, which points to a trade-off between diverse talent and coordination costs. Within the same firm, pay rises with a worker's human capital distance from the firm's core and falls with production distance. Finally, the AI risk of a job lies in where its workers can go. A job's own AI exposure predicts little of the rise in occupational unemployment since 2022, while the exposure of the occupations its workers can move to predicts it strongly, from the moment generative AI arrives.</p>
+        </div>
+      </section>
+
+      <hr>
+
+      <section id="teaching">
+        <h2>Teaching</h2>
+
+        <h3 class="subhead">UPF</h3>
+        <div class="teach">
+          <span class="year">2025–2026</span>
+          <span>Introduction to Game Theory (undergraduate)<br>Winner of the <strong class="prize">2026 Teaching Prize</strong> (€1,000)</span>
+          <span class="year">2024</span>
+          <span>Information Economics (undergraduate)<br>Introduction to Macroeconomics (undergraduate)</span>
+        </div>
+
+        <h3 class="subhead">University of Vienna</h3>
+        <div class="teach">
+          <span class="year">2019</span>
+          <span>Microeconomics (undergraduate)</span>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    document.querySelectorAll(".toggle").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var panel = document.getElementById(button.getAttribute("aria-controls"));
+        var open = button.getAttribute("aria-expanded") === "true";
+        button.setAttribute("aria-expanded", String(!open));
+        panel.hidden = open;
+      });
+    });
+  </script>
+</body>
+</html>
